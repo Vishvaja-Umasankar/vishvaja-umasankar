@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Vishvaja Umasankar</h1>
 
-<h3 align="center">Software Development | Machine Learning | Data Analytics | Artificial Intelligence</h3>
+<h3 align="center">Machine Learning | Data Science | LLM Applications | Data Engineering</h3>
 
 <p align="center">
-  Technology professional with 4 years of client-focused experience in software development, currently pursuing a Master's in Artificial Intelligence Design and Development at Seneca Polytechnic, Canada.
+  Engineer with 4 years of enterprise experience in Python automation, APIs and data-driven applications, now specializing in machine learning and AI. Pursuing a Master's in Artificial Intelligence Design and Development at Seneca Polytechnic, Canada, and building end-to-end machine learning and LLM projects.
 </p>
 
 <p align="center">
@@ -15,18 +15,18 @@
 
 ## 👨‍💻 About Me
 
-I am a technology professional with four years of experience working with clients, understanding business requirements, and developing software solutions. My background includes PHP application development, REST APIs, and MySQL databases.
+I build machine learning and LLM applications that go from raw data to a working, evaluated demo. I bring four years of enterprise engineering experience in Python automation, REST APIs, database optimization and demand-forecasting dashboards.
 
 Through my graduate studies and practical projects, I am expanding my expertise in Python, data analytics, machine learning, and AI-driven problem-solving.
 
 I am interested in opportunities where software engineering, data processing, and artificial intelligence come together to solve real-world business problems.
 
 - 🎓 Pursuing a Master's in Artificial Intelligence Design and Development at Seneca Polytechnic.
-- 💼 Bringing four years of client-focused software development experience.
+- 💼 Bringing four years of enterprise engineering experience in Python automation, APIs and data-driven applications.
 - 🤖 Building end-to-end machine learning and LLM projects: data collection, modelling, evaluation and a working demo.
 - 📊 Careful about evaluation: time-based splits, leakage checks, honest baselines and fairness checks.
 - 🌱 Continuously learning about AI systems, data workflows, and responsible AI.
-- 🎯 Interested in software development, data engineering, machine learning, and AI opportunities.
+- 🎯 Looking for AI, machine learning, data science and data engineering roles.
 
 ---
 
@@ -78,16 +78,14 @@ An end-to-end data pipeline and ML project on Toronto 311 data: SQL storage, dat
 ### Programming Languages
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP"/>
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="SQL"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"/>
 </p>
 
-### Software Development and APIs
+### Backend, APIs and Automation
 <p>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white" alt="Laravel"/>
-  <img src="https://img.shields.io/badge/Symfony-000000?style=flat&logo=symfony&logoColor=white" alt="Symfony"/>
   <img src="https://img.shields.io/badge/REST_APIs-02569B?style=flat" alt="REST APIs"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI"/>
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white" alt="Postman"/>
 </p>
 
@@ -172,14 +170,14 @@ These are areas of academic learning and continued development. My projects demo
 
 ## 💼 Professional Experience
 
-My four years of professional experience have helped me develop a strong foundation in client-focused software delivery.
+Four years at Tata Consultancy Services building automation, APIs and data-driven applications for enterprise clients. Experience that supports AI and data roles:
 
-- Developed web applications using PHP, Laravel, and Symfony.
-- Integrated REST APIs to support communication between application components.
-- Tested and validated API endpoints using Postman.
-- Worked with MySQL queries, indexing, and stored procedures to support database performance.
-- Worked with client requirements to understand problems and support practical technical solutions.
-- Developed communication, troubleshooting, documentation, and collaboration skills.
+- Built **Python automation** that cut virtual-desktop provisioning time from 60 to 10 minutes per request (**83% faster**) and reduced manual follow-ups by 30%.
+- Built **dashboards that forecast product demand from historical sales data**, helping business teams plan production and inventory.
+- Optimized database performance: queries, indexes and stored procedures (up to **40% faster**), and Azure database components (**25% faster** queries).
+- Built and maintained Azure-hosted **REST APIs** for reliable request processing.
+- Delivered through CI/CD and containers: GitHub Actions, Docker, Kubernetes and OpenShift.
+- Worked with stakeholders to turn business requirements into practical technical solutions.
 
 ---
 
@@ -190,13 +188,13 @@ My four years of professional experience have helped me develop a strong foundat
 - Improving data preparation and data quality workflows.
 - Going deeper on model evaluation, explainability and responsible AI.
 - Taking the Toronto 311 project through SQL, an API and Docker.
-- Connecting software development experience with data engineering and AI applications.
+- Connecting production engineering experience with data engineering and AI applications.
 
 ---
 
 ## 🤝 Connect With Me
 
-I am interested in connecting with professionals, collaborating on meaningful projects, and exploring opportunities in software development, data engineering, machine learning, and artificial intelligence.
+I am interested in connecting with professionals, collaborating on meaningful projects, and exploring opportunities in machine learning, data science, AI engineering and data engineering.
 
 <p>
   <a href="https://github.com/vishvaja-umasankar">
