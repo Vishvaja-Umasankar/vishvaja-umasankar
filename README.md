@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Vishvaja Umasankar</h1>
 
-<h3 align="center">Software Developer | Machine Learning | Data Science | LLM Applications</h3>
+<h3 align="center">Software Developer | Artificial Intelligence | Machine Learning | Data Science</h3>
 
 <p align="center">
-  Software developer with 4 years of enterprise experience in backend systems, REST APIs, databases and Python automation, now building machine learning and LLM applications. Pursuing a Master's in Artificial Intelligence Design and Development at Seneca Polytechnic, Canada.
+  Software developer with 4 years of enterprise experience in backend systems, REST APIs, databases and Python automation, now building AI, machine learning and LLM applications. Pursuing a Master's in Artificial Intelligence Design and Development at Seneca Polytechnic, Canada.
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About Me
 
-I combine software engineering with machine learning. I build ML and LLM applications that go from raw data to a working, evaluated demo, backed by four years of enterprise experience in backend development, REST APIs, database optimization, automation and CI/CD.
+I combine software engineering with artificial intelligence. I build AI, machine learning and LLM applications that go from raw data to a working, evaluated demo, backed by four years of enterprise experience in backend development, REST APIs, database optimization, automation and CI/CD.
 
 Through my graduate studies and practical projects, I am expanding my expertise in Python, data analytics, machine learning, and AI-driven problem-solving.
 
