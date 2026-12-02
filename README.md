@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Vishvaja Umasankar</h1>
 
-<h3 align="center">Machine Learning | Data Science | LLM Applications | Data Engineering</h3>
+<h3 align="center">Software Developer | Machine Learning | Data Science | LLM Applications</h3>
 
 <p align="center">
-  Engineer with 4 years of enterprise experience in Python automation, APIs and data-driven applications, now specializing in machine learning and AI. Pursuing a Master's in Artificial Intelligence Design and Development at Seneca Polytechnic, Canada, and building end-to-end machine learning and LLM projects.
+  Software developer with 4 years of enterprise experience in backend systems, REST APIs, databases and Python automation, now building machine learning and LLM applications. Pursuing a Master's in Artificial Intelligence Design and Development at Seneca Polytechnic, Canada.
 </p>
 
 <p align="center">
@@ -15,18 +15,18 @@
 
 ## 👨‍💻 About Me
 
-I build machine learning and LLM applications that go from raw data to a working, evaluated demo. I bring four years of enterprise engineering experience in Python automation, REST APIs, database optimization and demand-forecasting dashboards.
+I combine software engineering with machine learning. I build ML and LLM applications that go from raw data to a working, evaluated demo, backed by four years of enterprise experience in backend development, REST APIs, database optimization, automation and CI/CD.
 
 Through my graduate studies and practical projects, I am expanding my expertise in Python, data analytics, machine learning, and AI-driven problem-solving.
 
 I am interested in opportunities where software engineering, data processing, and artificial intelligence come together to solve real-world business problems.
 
 - 🎓 Pursuing a Master's in Artificial Intelligence Design and Development at Seneca Polytechnic.
-- 💼 Bringing four years of enterprise engineering experience in Python automation, APIs and data-driven applications.
+- 💼 Bringing four years of enterprise software development experience: backend systems, APIs, databases, automation and CI/CD.
 - 🤖 Building end-to-end machine learning and LLM projects: data collection, modelling, evaluation and a working demo.
 - 📊 Careful about evaluation: time-based splits, leakage checks, honest baselines and fairness checks.
 - 🌱 Continuously learning about AI systems, data workflows, and responsible AI.
-- 🎯 Looking for AI, machine learning, data science and data engineering roles.
+- 🎯 Looking for AI, machine learning, data science and AI-focused software engineering roles.
 
 ---
 
@@ -78,12 +78,15 @@ An end-to-end data pipeline and ML project on Toronto 311 data: SQL storage, dat
 ### Programming Languages
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP"/>
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="SQL"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"/>
 </p>
 
-### Backend, APIs and Automation
+### Software Development and APIs
 <p>
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white" alt="Laravel"/>
+  <img src="https://img.shields.io/badge/Symfony-000000?style=flat&logo=symfony&logoColor=white" alt="Symfony"/>
   <img src="https://img.shields.io/badge/REST_APIs-02569B?style=flat" alt="REST APIs"/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI"/>
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white" alt="Postman"/>
@@ -170,10 +173,10 @@ These are areas of academic learning and continued development. My projects demo
 
 ## 💼 Professional Experience
 
-Four years at Tata Consultancy Services building automation, APIs and data-driven applications for enterprise clients. Experience that supports AI and data roles:
+Four years at Tata Consultancy Services as a software developer for enterprise clients, building web applications, APIs, automation and data-driven tools:
 
 - Built **Python automation** that cut virtual-desktop provisioning time from 60 to 10 minutes per request (**83% faster**) and reduced manual follow-ups by 30%.
-- Built **dashboards that forecast product demand from historical sales data**, helping business teams plan production and inventory.
+- Developed **PHP web applications** (Laravel, Symfony) and **dashboards that forecast product demand from historical sales data**, helping business teams plan production and inventory.
 - Optimized database performance: queries, indexes and stored procedures (up to **40% faster**), and Azure database components (**25% faster** queries).
 - Built and maintained Azure-hosted **REST APIs** for reliable request processing.
 - Delivered through CI/CD and containers: GitHub Actions, Docker, Kubernetes and OpenShift.
