@@ -56,21 +56,6 @@ An end-to-end data science and machine learning project on **100,000 hospital ad
 
 **Repository:** [Hospital_length_of-stay](https://github.com/Vishvaja-Umasankar/Hospital_length_of-stay)
 
-### 🚗 Used Vehicle Price Prediction and Sale Classification
-Two supervised-learning tasks on used-vehicle data: **regression** to predict selling price and **classification** to predict whether a vehicle sells within its listing deadline.
-
-- Cleaned inconsistent categories, missing values and invalid records, then built preprocessing for numerical and categorical features.
-- Compared regression models with **MAE, RMSE and R²** and evaluated classifiers with appropriate classification metrics.
-
-**Technologies:** Python, pandas, scikit-learn, seaborn, Jupyter Notebook
-
-**Repository:** [used-vehicle-ml-prediction](https://github.com/Vishvaja-Umasankar/used-vehicle-ml-prediction)
-
-### 🚧 In Progress: Toronto 311 Service Requests, Resolution-Time Prediction
-An end-to-end data pipeline and ML project on Toronto 311 data: SQL storage, data-quality checks, EDA, a model, and an API packaged with Docker.
-
-**Repository:** [toronto-311-project](https://github.com/Vishvaja-Umasankar/toronto-311-project)
-
 ---
 
 ## 🛠️ Technical Skills
@@ -173,14 +158,22 @@ These are areas of academic learning and continued development. My projects demo
 
 ## 💼 Professional Experience
 
-Four years at Tata Consultancy Services as a software developer for enterprise clients, building web applications, APIs, automation and data-driven tools:
+**Software Developer, Tata Consultancy Services (TCS)** | Feb 2022 to Aug 2026 | Four years building web applications, APIs, automation and data-driven tools for enterprise clients.
 
-- Built **Python automation** that cut virtual-desktop provisioning time from 60 to 10 minutes per request (**83% faster**) and reduced manual follow-ups by 30%.
+**DevOps Engineer, Ericsson client** | Mar 2025 to Aug 2026
+- Built **Python automation** that cut virtual-desktop provisioning time from 60 to 10 minutes per request (**83% faster**).
+- Automated ticketing and internal workflows in Python, reducing manual follow-ups by 30%.
+- Troubleshot automation workflows and supported deployments with DevOps teams, reducing troubleshooting time by 25%.
+
+**Software Developer, British Telecom client** | Nov 2023 to Feb 2025
+- Built and maintained **Azure-hosted applications and REST APIs** for connection requests, improving data accuracy and reliable request processing.
+- Automated repetitive request-handling tasks, reducing manual effort by 30%.
+- Optimized Azure database components for transaction-heavy applications, improving query performance by 25%.
+
+**Software Developer, Apple client** | Feb 2022 to Oct 2023
 - Developed **PHP web applications** (Laravel, Symfony) and **dashboards that forecast product demand from historical sales data**, helping business teams plan production and inventory.
-- Optimized database performance: queries, indexes and stored procedures (up to **40% faster**), and Azure database components (**25% faster** queries).
-- Built and maintained Azure-hosted **REST APIs** for reliable request processing.
-- Delivered through CI/CD and containers: GitHub Actions, Docker, Kubernetes and OpenShift.
-- Worked with stakeholders to turn business requirements into practical technical solutions.
+- Optimized MySQL queries, indexes and stored procedures, improving performance by 40%.
+- Supported deployments with GitHub Actions, OpenShift and Kubernetes.
 
 ---
 
@@ -190,7 +183,6 @@ Four years at Tata Consultancy Services as a software developer for enterprise c
 - Building reproducible machine learning and LLM projects, from data pipeline to demo.
 - Improving data preparation and data quality workflows.
 - Going deeper on model evaluation, explainability and responsible AI.
-- Taking the Toronto 311 project through SQL, an API and Docker.
 - Connecting production engineering experience with data engineering and AI applications.
 
 ---
