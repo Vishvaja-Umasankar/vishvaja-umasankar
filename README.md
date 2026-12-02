@@ -23,8 +23,8 @@ I am interested in opportunities where software engineering, data processing, an
 
 - 🎓 Pursuing a Master's in Artificial Intelligence Design and Development at Seneca Polytechnic.
 - 💼 Bringing four years of client-focused software development experience.
-- 🤖 Building practical machine learning projects involving regression and classification.
-- 📊 Developing skills in data preparation, exploratory data analysis, and model evaluation.
+- 🤖 Building end-to-end machine learning and LLM projects: data collection, modelling, evaluation and a working demo.
+- 📊 Careful about evaluation: time-based splits, leakage checks, honest baselines and fairness checks.
 - 🌱 Continuously learning about AI systems, data workflows, and responsible AI.
 - 🎯 Interested in software development, data engineering, machine learning, and AI opportunities.
 
@@ -32,36 +32,44 @@ I am interested in opportunities where software engineering, data processing, an
 
 ## 🚀 Featured Projects
 
+### 🤖 LLM-Powered Project Copilot: Predict Jira Delays and Auto-Draft Status Reports
+An end-to-end AI project: a machine-learning classifier flags Jira tasks likely to be delayed, and a **local LLM (Llama 3.1 8B via Ollama)** drafts the weekly status report, shown in a **Streamlit** dashboard.
+
+- Collected **10,579 resolved tickets** from the Apache public Jira REST API (Kafka, Flink, Cassandra) and cleaned them to 10,472.
+- Defined "delayed" per issue type from training data only, used a **time-based train/test split**, and excluded comments, history and assignees to prevent **data leakage**.
+- Compared a baseline, logistic regression and random forest on **F1, recall and PR-AUC** (the baseline had the highest accuracy and caught almost no delays). Checked fairness across issue types and documented the weak spots.
+- Added **LLM safeguards**: fixed report format, ticket-key citations and an automatic check for invented tickets (0 found). Estimated about **25 minutes saved per report**.
+
+**Technologies:** Python, pandas, scikit-learn, TF-IDF, Streamlit, Ollama, Llama 3.1, Jira REST API
+
+**Repository:** [LLM-Powered-Project-Copilot](https://github.com/Vishvaja-Umasankar/LLM-Powered-Project-Copilot)
+
 ### 🏥 Hospital Length of Stay Prediction
+An end-to-end data science and machine learning project on **100,000 hospital admissions**: predict how long a patient will stay and flag likely overstays at admission.
 
-A machine learning project exploring hospital data to predict patient length of stay and identify potentially longer hospital stays.
+- **CatBoost regression** for length of stay (test R² 0.97, MAE 0.28 days) and a **LightGBM classifier** for 6+ day overstays (test recall 0.99, ROC-AUC 0.996).
+- Validated and cleaned the data, **detected target leakage**, tuned on train only, picked the decision threshold on validation and scored the test set once.
+- Compared 5 regression models and 4 tuned classifiers and tested class-imbalance methods (class weights, oversampling, SMOTE-NC).
+- Explained predictions with **SHAP** and estimated the business value (beds freed) under stated assumptions.
 
-**Key Activities**
-- Explored dataset structure, distributions, and data quality.
-- Prepared data for regression and classification models.
-- Evaluated model performance using appropriate metrics.
-- Investigated class imbalance and potential target leakage.
-- Considered the limitations of predictive models in healthcare applications.
+**Technologies:** Python, pandas, scikit-learn, CatBoost, LightGBM, XGBoost, SHAP, imbalanced-learn
 
-**Technologies:** Python, pandas, NumPy, scikit-learn, Jupyter Notebook
+**Repository:** [Hospital_length_of-stay](https://github.com/Vishvaja-Umasankar/Hospital_length_of-stay)
 
-**Repository:**
-- [Project](https://github.com/Vishvaja-Umasankar/Hospital_length_of-stay)
+### 🚗 Used Vehicle Price Prediction and Sale Classification
+Two supervised-learning tasks on used-vehicle data: **regression** to predict selling price and **classification** to predict whether a vehicle sells within its listing deadline.
 
-### 🚗 Used Vehicle Price Prediction
+- Cleaned inconsistent categories, missing values and invalid records, then built preprocessing for numerical and categorical features.
+- Compared regression models with **MAE, RMSE and R²** and evaluated classifiers with appropriate classification metrics.
 
-A supervised machine learning project designed to estimate used vehicle selling prices using vehicle attributes and listing information.
+**Technologies:** Python, pandas, scikit-learn, seaborn, Jupyter Notebook
 
-**Key Activities**
-- Performed exploratory data analysis and data cleaning.
-- Investigated missing values and inconsistent categorical values.
-- Prepared numerical and categorical features.
-- Developed and evaluated regression models.
-- Compared model performance using MAE, RMSE, and R².
+**Repository:** [used-vehicle-ml-prediction](https://github.com/Vishvaja-Umasankar/used-vehicle-ml-prediction)
 
-**Technologies:** Python, pandas, NumPy, scikit-learn, Matplotlib, Jupyter Notebook
+### 🚧 In Progress: Toronto 311 Service Requests, Resolution-Time Prediction
+An end-to-end data pipeline and ML project on Toronto 311 data: SQL storage, data-quality checks, EDA, a model, and an API packaged with Docker.
 
-**Repository:** [Project](https://github.com/Vishvaja-Umasankar/used-vehicle-ml-prediction)
+**Repository:** [toronto-311-project](https://github.com/Vishvaja-Umasankar/toronto-311-project)
 
 ---
 
@@ -89,6 +97,10 @@ A supervised machine learning project designed to estimate used vehicle selling 
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy"/>
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white" alt="Jupyter"/>
+  <img src="https://img.shields.io/badge/CatBoost-FFCC00?style=flat&logoColor=black" alt="CatBoost"/>
+  <img src="https://img.shields.io/badge/LightGBM-02569B?style=flat" alt="LightGBM"/>
+  <img src="https://img.shields.io/badge/XGBoost-337AB7?style=flat" alt="XGBoost"/>
+  <img src="https://img.shields.io/badge/SHAP-6A1B9A?style=flat" alt="SHAP"/>
 </p>
 
 - Data cleaning and preprocessing
@@ -98,9 +110,24 @@ A supervised machine learning project designed to estimate used vehicle selling 
 - Regression and classification
 - Model selection and performance comparison
 - Hyperparameter tuning concepts
-- Imbalanced-class evaluation
+- Imbalanced-class evaluation (class weights, oversampling, SMOTE-NC, threshold tuning)
+- Model explainability with SHAP and per-ticket risk reasons
+- Leakage control and time-based validation
+- Fairness and error analysis across groups
 - Data visualization
 - Model evaluation using MAE, RMSE, R², accuracy, precision, recall, F1-score, and confusion matrices
+
+### LLM and AI Applications
+<p>
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat" alt="Ollama"/>
+  <img src="https://img.shields.io/badge/Llama_3.1-0467DF?style=flat&logo=meta&logoColor=white" alt="Llama 3.1"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white" alt="Jira"/>
+</p>
+
+- Local LLM integration, prompt design and hallucination safeguards (fixed formats, citations, automated checks)
+- Text features with TF-IDF
+- Turning model outputs into dashboards and reports people can act on
 
 ### Databases
 <p>
@@ -159,9 +186,10 @@ My four years of professional experience have helped me develop a strong foundat
 ## 📚 Current Focus
 
 - Strengthening Python and SQL skills for data-focused roles.
-- Building reproducible machine learning projects.
+- Building reproducible machine learning and LLM projects, from data pipeline to demo.
 - Improving data preparation and data quality workflows.
-- Developing a deeper understanding of model evaluation and responsible AI.
+- Going deeper on model evaluation, explainability and responsible AI.
+- Taking the Toronto 311 project through SQL, an API and Docker.
 - Connecting software development experience with data engineering and AI applications.
 
 ---
@@ -174,7 +202,7 @@ I am interested in connecting with professionals, collaborating on meaningful pr
   <a href="https://github.com/vishvaja-umasankar">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="ADD_YOUR_LINKEDIN_URL_HERE">
+  <a href="https://www.linkedin.com/in/vishvaja-umasankar-52933a180/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
